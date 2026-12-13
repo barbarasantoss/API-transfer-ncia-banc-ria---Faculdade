@@ -1,0 +1,19 @@
+{
+  "stage": "code-generation",
+  "upstream_ids": ["BL-01", "BL-02", "BL-03", "BL-04", "BL-05", "BL-06", "BL-07", "D-02", "D-03", "D-04", "D-08", "D-09"],
+  "coverage": [
+    { "id": "BL-01", "status": "OK", "target": "app/models/account.py" },
+    { "id": "BL-02", "status": "OK", "target": "app/routers/accounts.py" },
+    { "id": "BL-03", "status": "OK", "target": "app/routers/accounts.py" },
+    { "id": "BL-04", "status": "OK", "target": "app/db/crud.py" },
+    { "id": "BL-05", "status": "OK", "target": "app/routers/accounts.py" },
+    { "id": "BL-06", "status": "OK", "target": "tests/test_api.py" },
+    { "id": "BL-07", "status": "OK", "target": "README.md" },
+    { "id": "D-02", "status": "OK", "target": "app/models/account.py" },
+    { "id": "D-03", "status": "OK", "target": "app/db/crud.py" },
+    { "id": "D-04", "status": "OK", "target": "app/models/transaction.py" },
+    { "id": "D-08", "status": "OK", "target": "app/db/crud.py" },
+    { "id": "D-09", "status": "OK", "target": "app/db/crud.py" }
+  ],
+  "reverse": []
+}
